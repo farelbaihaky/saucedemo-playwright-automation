@@ -148,7 +148,7 @@ saucedemo-playwright/
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/farelbaihaky/saucedemo-playwright.git
+git clone https://github.com/farelbaihaky/saucedemo-playwright-automation.git
 cd saucedemo-playwright
 ```
 
